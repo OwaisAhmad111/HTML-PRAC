@@ -1,0 +1,65 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+#Contact{color: rgb(255, 255, 255);
+border-radius: 3px ;
+padding: 10px;
+background-color: rgb(68, 26, 26);
+}
+#Contact:hover{
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+#herosec{
+    background: url(itachi1.jpg);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(itachi1.jpg);
+}
+
+#h1{font-size: 40px;
+color: white;}
+
+#p1{margin-top: 10px;
+margin-bottom: 10px;
+font-size: 20px;
+color:white}
+
+#pic{
+    width: 300px;
+    border-radius: 60%;
+    border: 2px solid  yellow;
+}
+#owii{
+    color: yellow;
+}
+        
+
+#Contact{
+    font-size: 20px;
+}
+#contactform{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.heading{
+    margin-bottom: 20px;
+    font-size: 15px;
+    height: 20px;
+    width: 70%;
+}
+#btn{
+    color:rgb(255, 255, 255);
+    background-color: rgb(68, 26, 26);
+}
+#haha{
+    background-color: rgb(59, 44, 44);
+}
